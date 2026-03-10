@@ -1,6 +1,6 @@
 # YourLocalAI — Releases
 
-Official release repository for [YourLocalAI](https://yourlocalai.com) installer downloads.
+Official release repository for [YourLocalAI](https://yourlocalai.net) installer downloads.
 
 ## What is this?
 
@@ -26,4 +26,4 @@ Your documents, chat history, and settings are never affected by updates.
 ## Support
 
 - Email: yourlocalai.help@gmail.com
-- Website: [yourlocalai.com](https://yourlocalai.com)
+- Website: [yourlocalai.net](https://yourlocalai.net)
